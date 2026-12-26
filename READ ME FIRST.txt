@@ -1,0 +1,45 @@
+EXAM DUTY MANAGER 3.4 PORTABLE
+M.N. College, Shahabad Markanda
+Designed & Developed by Dr. Ajay Kumar Arora, Librarian
+
+1. Extract the WHOLE ZIP into Documents. Do not run inside the ZIP.
+2. On Windows 10/11, double-click START EXAM DUTY MANAGER.cmd.
+   It chooses the 32-bit or 64-bit EXE. Alternatively choose the EXE manually.
+   A compatible modern default browser (Chrome, Edge or Firefox) is needed.
+   No internet is used for routine operations; Windows SQLite DLL is required.
+3. On your old V3 application, click Save/Export Backup. Exit V3.
+   On the new application click Restore Backup and select the JSON file.
+   The portable edition does not automatically import the old database.
+4. Enter and verify records. Check that the save status confirms saving.
+5. Click Save Backup and keep the downloaded JSON securely. Click Exit in
+   the app, not merely the browser X. Close before copying the whole folder.
+6. Copy the entire extracted folder to the clerk's Documents folder. Open
+   START EXAM DUTY MANAGER.cmd on that computer. Verify records and reports.
+   The Data/ExamDuty.sqlite file is the authoritative desktop database.
+   Backups/ contains automatic previous-state and daily pre-change backups.
+   Browser downloads may go to Downloads; move Excel files to Excel Reports
+   if desired. The folder is not a network share or multi-user system.
+7. Older Windows: the two EXEs were compiled using Go 1.23 (Windows 10/11).
+   They are not builds for Windows 7/8/8.1. If necessary, open Legacy Browser
+   Edition.html in an already installed compatible browser, e.g. Chromium
+   109 or Firefox with modern JS and dialog support. Do not use Internet Explorer.
+   Legacy edition stores data in browser LocalStorage, NOT SQLite. Export
+   JSON daily and restore the same JSON on the other computer. Private portal
+   encryption requires Web Crypto support. Old OS/browser security is limited.
+8. Use only ONE working copy. Computers do not sync or merge changes.
+   Keep the application and backups in a protected user folder, not a public
+   shared folder. Local data and JSON backups are not encrypted.
+
+Verification: 32-bit and 64-bit PE builds compiled, JS syntax checked.
+Windows runtime, legacy browser compatibility, SQLite persistence and full
+functional acceptance must be tested on target computers before official use.
+Unsigned executables may be flagged; consult IT for approval. Do not disable
+security tools. If Windows version is unknown, press Win+R, type winver.
+
+V3.4: Staff & Officers > Exam duty staff & designations > Add university Superintendent.
+Use University Superintendent on leave for a Deputy promotion or another authorised college officer.
+Export a backup from V3.2, then restore it in V3.4. Existing invalid regular Superintendent appointments must be corrected.
+
+V3.4: Staff & Officers > Exam duty staff & designations shows Morning and Evening side by side. Enter university Superintendent name directly in the relevant shift. For a multi-day appointment change the From/To dates. Use Both only for the same officer in both shifts. Use On leave / charge for temporary college charge.
+
+VERSION 3.4: Prepare Duty Chart shows one date and both shifts. Enter rooms, then tab to the next field; entries save without scrolling. Add / Edit duties lets you add or remove invigilators; manual additions are kept during auto assignment. Reports & Printing offers a report selector, preview, Excel and Print.
